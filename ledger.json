@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:21:30Z",
+  "updatedAt": "2026-12-17T11:23:00Z",
   "currency": "GBP",
   "market": "United Kingdom",
   "timezone": "Europe/London",
   "run": {
     "id": "2026-12-17-nightly",
     "startedAt": "2026-12-17T11:09:54Z",
-    "endedAt": "",
-    "status": "in_progress",
-    "summary": "Nightly run (UK / GBP) in progress: audited existing ventures (none on file), scouted and scored three UK ideas, built and deployed RigMile UK (12 pages, £0 cash cost) at https://cpyatescy-cmd.github.io/rigmile/, and published the automated weekly GOV.UK fuel-price refresh. Dashboard publication in progress."
+    "endedAt": "2026-12-17T11:23:00Z",
+    "status": "completed",
+    "summary": "Nightly run complete (UK / GBP): audited existing ventures (none on file), scouted and scored three UK ideas, built and deployed RigMile UK (12 pages, £0 cash cost) at https://cpyatescy-cmd.github.io/rigmile/ with automated weekly GOV.UK fuel-price refresh, and published this dashboard at https://cpyatescy-cmd.github.io/venture-command/. Total cost £0.00, revenue £0.00, net £0.00."
   },
   "ventures": [
     {
@@ -24,7 +24,7 @@
       "buildStartedAt": "2026-12-17T11:09:54Z",
       "buildCompletedAt": "2026-12-17T11:20:30Z",
       "buildMinutes": 11,
-      "timeSpentHours": 0.35,
+      "timeSpentHours": 0.28,
       "costGbp": 0,
       "revenueGbp": 0,
       "netProfitGbp": 0,
@@ -98,6 +98,15 @@
       "venture": "rigmile",
       "durationMinutes": 1,
       "costGbp": 0
+    },
+    {
+      "timestamp": "2026-12-17T11:22:31Z",
+      "agent": "ledger_auditor",
+      "action": "Published UK command dashboard to GitHub Pages and closed the run",
+      "detail": "Created public repo cpyatescy-cmd/venture-command containing the generated dashboard and ledger snapshot (GBP, Europe/London) and enabled Pages at https://cpyatescy-cmd.github.io/venture-command/ (HTTP 200, 249 ms). Final totals: 1 venture live, 17 min of agent time (0.28 hrs), £0.00 cost, £0.00 revenue, £0.00 net profit. No paid services; revenue blockers and follow-ups documented for the owner.",
+      "venture": "rigmile",
+      "durationMinutes": 1,
+      "costGbp": 0
     }
   ],
   "costs": [],
@@ -140,7 +149,7 @@
   "metrics": {
     "tokenUsage": null,
     "tokenUsageNote": "Exact token usage is not exposed by the local harness for this run; left null rather than fabricated. Cash API spend is £0.00 (no paid APIs called: web research via built-in search, GOV.UK public data via free Content API, GitHub Pages free tier).",
-    "uptimeNote": "RigMile UK checked at 2026-12-17T11:21:22Z: HTTP 200 in 347 ms (GitHub Pages). Uptime is checked manually at run close; no paid monitoring service.",
+    "uptimeNote": "RigMile UK checked at 2026-12-17T11:21:22Z: HTTP 200 in 347 ms (GitHub Pages). Dashboard checked at 2026-12-17T11:22:29Z: HTTP 200 in 249 ms, CSS asset HTTP 200. Uptime is checked at run close; no paid monitoring service.",
     "timeTrackingNote": "Time spent is agent wall-clock duration in minutes (Europe/London display); parallel subagent work means summed durations can exceed elapsed run time."
   },
   "notes": [
@@ -149,6 +158,7 @@
     "Monetization is wired but inactive: AdSense and affiliate/partner slots render nothing until an account is approved and configured (site.config.json / data/partners.json). Revenue therefore remains £0.00 and no fake ads, links or earnings are shown.",
     "Blocker for revenue: ad-network approval (e.g. Google AdSense) and affiliate programme onboarding require the account owner's identity/payment details and cannot be completed autonomously. Traffic/SEO growth (indexing, backlinks) is also required before meaningful ad revenue.",
     "Runtime note: the four named sub-agents from the brief (@trend_scout, @venture_architect, @ops_deployer, @ledger_auditor) are not installed in .opencode/agent (only game-studio agents exist). Built-in general subagents were used for scouting and the dashboard baseline under those role briefs; the director completed architecture, build, deployment and UK currency/timezone correction directly.",
-    "Suggested review: verify UK search volumes for HGV/van cost-per-mile terms, consider Google Search Console submission once an owner account exists, and review AdSense/consent requirements before enabling ads. Suggested kill/iterate check at day 90."
+    "Suggested review: verify UK search volumes for HGV/van cost-per-mile terms, consider Google Search Console submission once an owner account exists, and review AdSense/consent requirements before enabling ads. Suggested kill/iterate check at day 90.",
+    "Live URLs: venture https://cpyatescy-cmd.github.io/rigmile/ · source https://github.com/cpyatescy-cmd/rigmile · dashboard https://cpyatescy-cmd.github.io/venture-command/ · dashboard source https://github.com/cpyatescy-cmd/venture-command. Weekly fuel refresh workflow: .github/workflows/update-fuel-data.yml (Tuesdays 11:00 UTC); deploy workflow: .github/workflows/deploy.yml."
   ]
 }
